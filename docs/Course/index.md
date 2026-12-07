@@ -9,6 +9,9 @@
 
 
 ## Table of Contents
+
+- [AI Infra 学习笔记](ai-infra/index.md) · [环境安装与验收](ai-infra/setup.md) · [学习日志](ai-infra/log.md)
+
 - Duke Introductory C Programming
     - [Course information](Course/../dukeC/1_information.md)
     - [Module 1 Programming Fundamentals](Course/../dukeC/2.md)

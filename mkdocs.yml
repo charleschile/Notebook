@@ -70,6 +70,10 @@ nav:
 
   - EECS Course:
     - Course/index.md
+    - AI Infra:
+      - 学习路线: Course/ai-infra/index.md
+      - 环境安装与验收: Course/ai-infra/setup.md
+      - 学习日志: Course/ai-infra/log.md
     - Stanford CS106L:
       - Course/cs106L/CS106L.md
 
